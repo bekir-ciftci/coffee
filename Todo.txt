@@ -1,0 +1,8 @@
+- Alle Bilder in Menu
+- Services Section anders machen
+- Testimonial Text und Bild überarbeiten
+- MapSection hälfte test hälte karte
+- Footer überarbeiten
+- Banner Section überarbeiten
+- Gitlab hinzufügen
+- NavBar links überarbeiten
